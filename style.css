@@ -1,0 +1,267 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: "Ubuntu", sans-serif;
+}
+body{
+  background-color: #f7f7f8;
+  padding: 1%;
+  flex-wrap: wrap;
+}
+#head{
+  display: flex;
+  justify-content: space-between;
+  background-color: #fbfbfc;
+  padding: 10px 30px;
+  border-radius: 40px;
+  box-shadow: 0px 2px 10px #00000025;
+  align-items: center;
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+.logo-rgn{
+  background-color: #eeeeee;
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  margin-left: 10px;
+  border-radius: 30px;
+}
+.logo-rgn:hover{
+  background-color: #d5d5d5;
+}
+.logo-rgn img{
+  width: 20px;
+  padding: 5px 10px;
+  transition: .5s;
+}
+.logo-icom img{
+  width: 120px;
+  margin: 5px;
+  padding: 5px;
+}
+.logo-icom img:hover{
+  cursor: pointer;
+}
+
+.nev ul{
+  display: flex;list-style-type: none;
+  justify-content: space-around;
+}
+.nev ul li{
+  margin: 5px 10px;
+  padding: 8px 30px;
+  cursor: pointer;
+  border-radius: 30px;
+}
+.nev ul li:hover{
+  background-color: #ffe4e4;
+  color: #f23f39;
+  transition: .5s;
+}
+.spng{
+  display: flex;
+  align-items: center;
+}
+.dark_icon{
+  width: 70px;
+}
+.dark_icon{
+  width: 60px;
+  background-color: #eeeeef;
+  border: 1px solid #eeeeef;
+  margin: 5px 15px;
+  padding: 0 8px;
+  border-radius: 20px;
+}
+.dark_icon:hover{
+  box-shadow: 0px 4px 20px #f23f3935;
+  border: 1px solid #f23f39;
+  transition: .5s;
+}
+.s-bag{
+  width: 40px;
+  background-color: #eeeeef;
+  border: 1px solid #eeeeef ;
+  padding: 5px 20px;
+  border-radius: 20px;
+  margin: 5px 15px;
+}
+.s-bag:hover{
+  box-shadow: 0px 4px 20px #f23f3935;
+  border: 1px solid #f23f39;
+  transition: .5s;
+}
+.btn-sing{
+  padding: 10px 30px;
+  background-color:#f23f39 ;
+  border: 2px solid #f23f39 ;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  margin: 5px 15px;
+}
+.btn-sing:hover{
+  box-shadow: 0px 4px 20px #f23f3935;
+  background-color:#ffffff ;
+  border: 2px solid #f23f39 ;
+  color: #f23f39;
+  transition: .5s;
+}
+
+
+/* hero */
+.hero{
+  display: flex;
+  margin: 50px 100px;
+}
+.wc{
+  background-color: #f23f39;
+  width: 50%;
+  text-align: center;
+  padding: 50px;
+  border-radius: 20px 0px 0px 20px;
+  box-shadow: 0px 2px 10px #00000025;
+}
+.wc *{
+  color: #212529;
+}
+.wc h1{
+  font-size: 46px;
+  padding: 20px 30px;
+}
+.wc p{
+  font-size: 16px;
+  padding: 20px 30px;
+}
+.wc .cr-ac{
+  background-color: #ffffff;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  padding: 10px 30px;
+  width: 30%;
+  margin: 10px auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.wc .cr-ac:hover{
+  background-color: #d4d3d3;
+}
+.wc .cr-ac span{
+  color: #f23f39;
+  font-weight: bold;
+  font-size: 18px;
+}
+.wc .google{
+  background-color: #eeeeee;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  padding: 10px 30px;
+  width: 70%;
+  margin: 10px auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.wc  .google:hover{
+  background-color: #d4d3d3;
+}
+.login{
+  background-color:#f9f9f9 ;
+  width: 50%;
+  padding: 70px;
+  border-radius:0 20px  20px 0;
+  
+  box-shadow: 0px 2px 10px #00000025;
+  
+}
+.login h2{
+  padding-top: 20px;
+  font-size: 35px;
+  text-align: center;
+  color: #f23f39;
+}
+.login form .input{
+  width: 100%;
+  height: 30px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #21252920;
+}
+.login form label{
+  border-bottom: 10px;
+}
+.ck-for{
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 20px;
+}
+.for-pass a{
+  text-decoration: none;
+  color: #f23f39;
+}
+.sub{
+  margin-top: 20px;
+}
+
+.si{
+  width: 100%;
+  font-size: 18px;
+  padding: 10px;
+  background-color: #f23f39;
+  border: 1px solid #f23f39;
+  border-radius: 10px;
+  font-weight: 600;
+  margin: 20px 5px;
+  cursor: pointer;
+}
+.si:hover{
+  background-color: #fff4f4;
+  transition: .5s;
+}
+.li{
+  width: 100%;
+  font-size: 18px;
+  padding:  10px;
+  background-color: #ffffff;
+  border: 1px solid #f23f39;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  /* margin: 20px 5px; */
+}
+.li:hover{
+  background-color: #f23f39;
+  transition: .5s;
+}
+.uper{
+  width: 90%;
+  padding: 80px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.link ul  {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-around;
+  gap: 20px;
+}
+.link ul li a{
+  text-decoration: none;
+  color: #767575;
+}
+.copy-right p{
+  color: #767575;
+}
+.socel i {
+  color: #767575;
+  padding: 20px;
+}
